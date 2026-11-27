@@ -190,10 +190,9 @@ int main(){
                 cout << "Total deductions:    " << totalDeductions << endl;
                 cout << "Total net payroll:   " << totalNet << endl;
             }
-
-        // ----- EXIT -----
+            
         } else {
-            cout << "Goodbye!\n";
+            cout << "Exiting..\n";
         }
 
     } while(choice != 0);
