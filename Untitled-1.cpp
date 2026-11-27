@@ -103,9 +103,8 @@ int main(){
             underHours = 0;
 
             for(int i = 1; i <= irregularDays; i++){
-                cout << "Irregular day " << i << endl;
                 while(true){
-                    cout << "Hours worked (0 if absent): ";
+                    cout << "Hours worked within that day \n(0 if absent): ";
                     if(cin >> hours && hours >= 0 && hours <= 24){
                         cin.ignore(1000, '\n');
                         break;
