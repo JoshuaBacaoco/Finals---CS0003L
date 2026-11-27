@@ -85,13 +85,13 @@ int main(){
                 }
                 cout << "Invalid Entry. Enter a number from 1 to 31.\n";
                 cin.clear();
-                cin.ignore(1000, '\n');
+                cin.ignore(100, '\n');
             }
 
             while(true){
-                cout << "How many days were NOT exactly 8 hours (overtime, undertime, or absent)?: ";
+                cout << "How many days were NOT exactly 8 hours \n(overtime, undertime, or absent)?: ";
                 if(cin >> irregularDays && irregularDays >= 0 && irregularDays <= days){
-                    cin.ignore(1000, '\n');
+                    cin.ignore(100, '\n');
                     break;
                 }
                 cout << "Invalid Entry. Enter a number from 0 to " << days << ".\n";
