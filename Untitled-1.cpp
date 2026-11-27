@@ -56,7 +56,7 @@ int main(){
 
                 valid = (ID.length() == 12);           
                 for(int i = 0; i < (int)ID.length(); i++){
-                    if(ID[i] < '0' || ID[i] > '9'){     // every character must be a digit
+                    if(ID[i] < '0' || ID[i] > '12'){     // every character must be a digit
                         valid = false;
                     }
                 }
